@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f4f6fb;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #0a1f44;
+    color: white;
+}
+
+.navbar nav a{
+    color: white; 
+    text-decoration: none;
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.navbar nav a:hover{
+    text-decoration: underline;
+}
+
+.logo{
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: linear-gradient(45deg, #0ea5e9, #22c55e);
+}
+
+.contenu{
+    background: linear-gradient(135deg, #0a1f44, #102e6e);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom-right-radius: 80px;
+    border-bottom-left-radius: 80px;
+}
+
+.contenu h1{
+    font-size: 36px;
+}
+
+.contenu p{
+    margin: 10px 0 30px;
+    margin-bottom: 100px;
+}
+
+.convertisseur{
+    background: white;
+    color: black;
+    max-width: 700px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.ranger{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#echange{
+    font-size: 18px;
+    padding: 10px;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    font-weight: 900;
+}
+
+#echange:hover{
+    transform: rotate(180deg);
+    transition: 0.3s;
+}
+
+input, select {
+    padding: 10px;
+    font-size: 16px;
+    width: 100%;
+    flex: 1;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+#resultat{
+    margin-top: 30px;
+    padding: 15px;
+    background: #e8f5e9;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #2e7d32;
+    display: none;
+}
+
+#conv{
+    background: #1a73e8;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 50%;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#conv:hover{
+    background: #1557b0;
+}
+
+#conv:disabled{
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Section Historique */
+.historique-section{
+    display: none;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.historique-section.active{
+    display: block;
+}
+
+.historique-section h2{
+    color: #0a1f44;
+    margin-bottom: 20px;
+}
+
+.historique-liste{
+    list-style: none;
+}
+
+.historique-item{
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.historique-item:hover{
+    background: #f9f9f9;
+}
+
+.historique-details{
+    flex: 1;
+}
+
+.historique-date{
+    color: #666;
+    font-size: 12px;
+}
+
+.historique-conversion{
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.btn-effacer{
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn-effacer:hover{
+    background: #c82333;
+}
+
+.aucun-historique{
+    text-align: center;
+    color: #999;
+    padding: 30px;
+}
+
+.loading{
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+}

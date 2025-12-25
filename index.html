@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur de devises</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">OdiDevise+</div>
+        <nav>
+            <a href="#" id="lien-historique">Historique</a>
+            <a href="#" id="lien-convertisseur">Convertisseur</a>
+        </nav>
+    </header>
+
+    <section class="contenu" id="section-convertisseur">
+        <h1>Convertisseur de devises</h1>
+        <p>Le change sans complication</p>
+        <div class="convertisseur">
+            <div class="ranger">
+                <input type="number" id="montant" value="1" min="0" placeholder="Montant">
+                <select id="monnaie1">
+                    <option value="EUR">EUR</option> 
+                    <option value="USD">USD</option>    
+                    <option value="XAF">XAF</option> 
+                    <option value="GBP">GBP</option> 
+                    <option value="JPY">JPY</option>
+                    <option value="CAD">CAD</option>
+                    <option value="CHF">CHF</option>
+                    <option value="CNY">CNY</option>
+                </select>
+
+                <button id="echange">⇄</button>
+
+                <select id="monnaie2">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>    
+                    <option value="XAF">XAF</option> 
+                    <option value="GBP">GBP</option> 
+                    <option value="JPY">JPY</option>
+                    <option value="CAD">CAD</option>
+                    <option value="CHF">CHF</option>
+                    <option value="CNY">CNY</option>
+                </select>
+            </div>
+            
+            <div id="resultat"></div>
+            <div class="loading" id="loading"></div>
+            <button id="conv">Convertir</button>
+        </div>
+    </section>
+
+    <section class="historique-section" id="section-historique">
+        <h2>📋 Historique des conversions</h2>
+        <ul class="historique-liste" id="historique-liste">
+            <li class="aucun-historique">Aucune conversion effectuée</li>
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
